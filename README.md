@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Toast's Twitterbot Templte" width="100%">
+  <img src="assets/banner.jpg" alt="Toast's Twitterbot Template" width="100%">
 </p>
 
 # Twitter Bot Template
