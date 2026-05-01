@@ -1,0 +1,15 @@
+{
+  "twitter": {
+    "consumer_key": "YOUR_CONSUMER_KEY",
+    "consumer_secret": "YOUR_CONSUMER_SECRET",
+    "access_token": "YOUR_ACCESS_TOKEN",
+    "access_secret": "YOUR_ACCESS_SECRET"
+  },
+  "ollama": {
+    "host": "http://localhost:11434/api/generate",
+    "model": "llama3"
+  },
+  "prompt_template": "Write a short tweet about: {data}",
+  "source_url": "https://api.example.com/data",
+  "dry_run": true
+}
