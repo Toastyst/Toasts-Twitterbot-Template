@@ -1,9 +1,14 @@
 {
+  "post_backend": "twitter",
   "twitter": {
     "consumer_key": "YOUR_CONSUMER_KEY",
     "consumer_secret": "YOUR_CONSUMER_SECRET",
     "access_token": "YOUR_ACCESS_TOKEN",
     "access_secret": "YOUR_ACCESS_SECRET"
+  },
+  "xquik": {
+    "api_key": "YOUR_XQUIK_API_KEY",
+    "api_url": "https://xquik.com/api/v1/x/tweets"
   },
   "ollama": {
     "host": "http://localhost:11434/api/generate",

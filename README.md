@@ -64,11 +64,16 @@ A simple, configurable Twitter bot that generates and posts tweets using local A
 
    ```json
    {
+     "post_backend": "twitter",
      "twitter": {
        "consumer_key": "YOUR_CONSUMER_KEY",
        "consumer_secret": "YOUR_CONSUMER_SECRET",
        "access_token": "YOUR_ACCESS_TOKEN",
        "access_secret": "YOUR_ACCESS_SECRET"
+     },
+     "xquik": {
+       "api_key": "YOUR_XQUIK_API_KEY",
+       "api_url": "https://xquik.com/api/v1/x/tweets"
      },
      "ollama": {
        "host": "http://localhost:11434/api/generate",
@@ -79,6 +84,11 @@ A simple, configurable Twitter bot that generates and posts tweets using local A
      "dry_run": true
    }
    ```
+
+   `post_backend` defaults to `twitter`. To post through Xquik instead,
+   set `"post_backend": "xquik"` and provide `xquik.api_key` or set
+   `XQUIK_API_KEY` in your environment. `xquik.api_url` defaults to
+   `https://xquik.com/api/v1/x/tweets`.
 
 ## Usage
 
@@ -105,6 +115,12 @@ Once testing is successful:
 ### Twitter
 
 - `consumer_key`, `consumer_secret`, `access_token`, `access_secret`: Your Twitter API keys
+
+### Posting Backend
+
+- `post_backend`: Use `twitter` for direct Twitter API posting or `xquik` for Xquik
+- `xquik.api_key`: Xquik API key. You can also set `XQUIK_API_KEY`
+- `xquik.api_url`: Optional Xquik create-tweet URL
 
 ### Ollama
 
